@@ -6,6 +6,10 @@ Developed an interactive Tableau dashboard to analyze retail sales, profitabilit
 The project demonstrates data preparation, validation, business intelligence reporting, interactive visualization, and business insight development.
 
 ## Interactive Dashboard
+## Dashboard Preview
+
+![Tableau Superstore Dashboard](Tableau_Superstore_Dashboard.png)
+
 [View Dashboard on Tableau Public](https://public.tableau.com/views/SuperstoreSalesandProfitabilityAnalysis_17968491255730/SuperstoreSalesProfitabilityDashboard)
 
 ## Tools and Technologies
